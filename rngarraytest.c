@@ -13,7 +13,6 @@ void rag();
 
 //utils
 void printelements(int active1, int active2);
-void victory_pass();
 
 //sorting algs
 void bubblesort();
@@ -27,7 +26,6 @@ int main(){
     printelements(-1,-1);
     system("pause");
     bubblesort();
-    victory_pass();
     return 0;
 
     
@@ -95,29 +93,4 @@ void bubblesort(){
         //usleep(50000);
     }
     
-}
-
-void victory_pass() {
-    // Sweep left to right across the sorted array
-    for (int i = 0; i < ARRAY_SIZE; i++) {
-        
-        // 1. Highlight the current bar in green
-        printelements(i, i);
-        
-        // 2. Calculate a smoothly rising pitch.
-        // We tie this to the index 'i' instead of the element value 
-        // to guarantee a perfectly smooth upward scale, even if there are duplicates!
-        int pitch = 300 + (i * 15); 
-        
-        // 3. Play the sound and pause briefly so the sweep is visible
-        Beep(pitch, 20); 
-        // usleep(10000); 
-    }
-    
-    // Clear the final highlight
-    printelements(-1, -1);
-    
-    // A satisfying double-chime to announce the program is fully complete
-    Beep(1000, 300);
-    Beep(1500, 500);
 }
