@@ -86,7 +86,7 @@ void oddevensort() {
                 printelements(i,i);
             }
         }
-
+        Beep(700 + (beep * 20), 50);
         // --- PHASE 2: EVEN ---
         for (int i = 0; i <= ARRAY_SIZE - 2; i += 2) {
             if (elements[i] > elements[i + 1]) {

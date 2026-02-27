@@ -85,7 +85,7 @@ void selectionsort(){
         }
         elements[index] = elements[i];
         elements[i] = smallest;
+        printelements(i,i);
         Beep(400 + (i * 20), 50);
-        //printelements(-1,-1);
     }
 }
